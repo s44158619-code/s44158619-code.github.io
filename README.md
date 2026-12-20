@@ -23,6 +23,15 @@
 | `/project/` | 프로젝트 및 개인 글 모음   |
 | `/contact/` | 이메일/지도/연락처         |
 
+## 🗂️ 2026학년도 2학기 프로젝트
+
+| 프로젝트 | 내용 | 저장소 |
+| --- | --- | --- |
+| ReqLab | API 시나리오 자동 검증 도구, CLI·Markdown/JUnit 리포트 | [reqlab-api-scenario-runner](https://github.com/s44158619-code/reqlab-api-scenario-runner) |
+| CampusHub | 학생회 모집·부서 업무 통합 웹서비스 (웹서비스설계 Term Project) | [Webservice-TP](https://github.com/s44158619-code/Webservice-TP) |
+
+두 프로젝트 모두 구현·테스트·문서 작성에 AI 도구를 활용했으며, 활용 범위는 각 저장소 README에 공개했습니다.
+
 ## 📜 제작자 정보
 
 - 이름: **성윤오**
